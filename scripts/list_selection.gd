@@ -40,8 +40,8 @@ func _ready() -> void:
 		if i == current.x:
 			show_bg(i)
 
-	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
-	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+	#Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
+	#DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if Globals.changing_scene:
@@ -72,15 +72,16 @@ func _unhandled_input(event: InputEvent) -> void:
 			current_button.deselect()
 			current.y = (current.y + 1) % rows
 			current_button.select()
-		KEY_ENTER:
-			if current_button.list != null:
+	
+	if event.is_action_pressed("enter"):
+		if current_button.list != null:
 				Globals.list = current_button.list
 				Globals.current = current
 				Globals.new_scene_path = main_scene_path
 				Globals.transition_position = current_button.get_global_rect().get_center()
 				Signals.change_scene.emit()
-		KEY_ESCAPE:
-			get_tree().quit()
+	elif event.is_action_pressed("back"):
+		pass #get_tree().quit()
 
 func show_bg(index: int) -> void:
 	if tweens[index]:

@@ -86,9 +86,10 @@ func _unhandled_input(event: InputEvent) -> void:
 			next_image()
 		KEY_LEFT:
 			previous_image()
-		KEY_ESCAPE:
-			Globals.new_scene_path = list_selection_scene_path
-			Signals.change_scene.emit()
+			
+	if event.is_action_pressed("back"):
+		Globals.new_scene_path = list_selection_scene_path
+		Signals.change_scene.emit()
 
 func bounded_index(i: int) -> int:
 	return (current + offset + i + list.size()) % list.size()
