@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://d2odess8i1dld"]
+
+[ext_resource type="Texture2D" uid="uid://rda1svtjpfwn" path="res://res/img/iria/cercis siliquastrum 01.png" id="1_wx1j1"]
+[ext_resource type="Texture2D" uid="uid://cnxpy3sja4ssn" path="res://res/img/iria/cercis siliquastrum 02.png" id="2_hhc0g"]
+[ext_resource type="Texture2D" uid="uid://bxclslqrxa4ei" path="res://res/img/iria/cercis siliquastrum 03.png" id="3_dhaex"]
+[ext_resource type="Texture2D" uid="uid://wudbqp7yl3qx" path="res://res/img/iria/cercis siliquastrum 04.png" id="4_5jbun"]
+[ext_resource type="Texture2D" uid="uid://bmcmgd2ta4w5a" path="res://res/img/iria/cercis siliquastrum 05.png" id="5_nhwuy"]
+[ext_resource type="Texture2D" uid="uid://bo0hg2gv8eaxj" path="res://res/img/iria/cercis siliquastrum 06.png" id="6_sog0d"]
+[ext_resource type="Texture2D" uid="uid://bkgvib8qelvpx" path="res://res/img/iria/cercis siliquastrum 07.png" id="7_rn350"]
+[ext_resource type="Texture2D" uid="uid://bdjv5pv33cvdl" path="res://res/img/iria/cercis siliquastrum 08.png" id="8_3k35v"]
+[ext_resource type="Texture2D" uid="uid://cm0gav0gjitwy" path="res://res/img/iria/cercis siliquastrum 09.png" id="9_yrnr5"]
+[ext_resource type="Texture2D" uid="uid://bt5khfg28o80w" path="res://res/img/iria/cercis siliquastrum 10.png" id="10_yxtkp"]
+[ext_resource type="Texture2D" uid="uid://eaeou68rcaow" path="res://res/img/iria/cercis siliquastrum 11.png" id="11_ec3g0"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="12_s6yh4"]
+
+[resource]
+script = ExtResource("12_s6yh4")
+common_name = "ciclamor"
+scientific_name = "[i]Cercis siliquastrum[br]Fabaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_wx1j1"), ExtResource("2_hhc0g"), ExtResource("3_dhaex"), ExtResource("4_5jbun"), ExtResource("5_nhwuy"), ExtResource("6_sog0d"), ExtResource("7_rn350"), ExtResource("8_3k35v"), ExtResource("9_yrnr5"), ExtResource("10_yxtkp"), ExtResource("11_ec3g0")])
+color1 = Color(0.7387, 0.89, 0.83956665, 1)
+color2 = Color(0.63808334, 0.2925, 0.65, 1)
+color3 = Color(0.4, 0.08, 0.28266665, 1)

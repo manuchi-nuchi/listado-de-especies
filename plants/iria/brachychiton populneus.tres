@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://bs4ali7k0amt4"]
+
+[ext_resource type="Texture2D" uid="uid://dw181odv4nglu" path="res://res/img/iria/brachychiton populneus 01.png" id="1_g1lvy"]
+[ext_resource type="Texture2D" uid="uid://823xe7td3wvs" path="res://res/img/iria/brachychiton populneus 02.png" id="2_bhw06"]
+[ext_resource type="Texture2D" uid="uid://5hidgenxnrso" path="res://res/img/iria/brachychiton populneus 03.png" id="3_nl4qv"]
+[ext_resource type="Texture2D" uid="uid://cccwofnefkwxt" path="res://res/img/iria/brachychiton populneus 04.png" id="4_40it7"]
+[ext_resource type="Texture2D" uid="uid://b678nuld15p48" path="res://res/img/iria/brachychiton populneus 05.png" id="5_hv72y"]
+[ext_resource type="Texture2D" uid="uid://6ec7eblsymd7" path="res://res/img/iria/brachychiton populneus 06.png" id="6_n4eqg"]
+[ext_resource type="Texture2D" uid="uid://egtpqsh7gowa" path="res://res/img/iria/brachychiton populneus 07.png" id="7_tuxb2"]
+[ext_resource type="Texture2D" uid="uid://c7rsomwy0n8ym" path="res://res/img/iria/brachychiton populneus 08.png" id="8_o3psj"]
+[ext_resource type="Texture2D" uid="uid://cdf1ahybhw04v" path="res://res/img/iria/brachychiton populneus 09.png" id="9_s0vas"]
+[ext_resource type="Texture2D" uid="uid://cayaspcjvki5g" path="res://res/img/iria/brachychiton populneus 10.png" id="10_cuawe"]
+[ext_resource type="Texture2D" uid="uid://jk6fsjjysn2x" path="res://res/img/iria/brachychiton populneus 11.png" id="11_06x8p"]
+[ext_resource type="Texture2D" uid="uid://dtuchgci5fy60" path="res://res/img/iria/brachychiton populneus 12.png" id="12_kwisi"]
+[ext_resource type="Texture2D" uid="uid://de8vgw51fn6ou" path="res://res/img/iria/brachychiton populneus 13.png" id="13_617tl"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="16_rh8jf"]
+
+[resource]
+script = ExtResource("16_rh8jf")
+common_name = "braquiquito"
+scientific_name = "[i]Brachychiton populneus[br]Malvaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_g1lvy"), ExtResource("2_bhw06"), ExtResource("3_nl4qv"), ExtResource("4_40it7"), ExtResource("5_hv72y"), ExtResource("6_n4eqg"), ExtResource("7_tuxb2"), ExtResource("8_o3psj"), ExtResource("9_s0vas"), ExtResource("10_cuawe"), ExtResource("11_06x8p"), ExtResource("12_kwisi"), ExtResource("13_617tl")])
+color1 = Color(0.8496533, 0.89, 0.7387, 1)
+color2 = Color(0.65, 0.38187498, 0.2925, 1)
+color3 = Color(0.06190308, 0.34106758, 0.18764153, 1)

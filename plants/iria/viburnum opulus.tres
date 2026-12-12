@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://dcf1ji4c5us5"]
+
+[ext_resource type="Texture2D" uid="uid://b8qpihabrbd7r" path="res://res/img/iria/viburnum opulus 01.png" id="1_22nf6"]
+[ext_resource type="Texture2D" uid="uid://bgec58l2jh365" path="res://res/img/iria/viburnum opulus 02.png" id="2_qyehn"]
+[ext_resource type="Texture2D" uid="uid://csmm2852cr7kb" path="res://res/img/iria/viburnum opulus 03.png" id="3_105uc"]
+[ext_resource type="Texture2D" uid="uid://dsi0xjtvtkdxl" path="res://res/img/iria/viburnum opulus 04.png" id="4_uxnlr"]
+[ext_resource type="Texture2D" uid="uid://doer1a0456247" path="res://res/img/iria/viburnum opulus 05.png" id="5_24u43"]
+[ext_resource type="Texture2D" uid="uid://dq5emr5v3b68t" path="res://res/img/iria/viburnum opulus 06.png" id="6_hwa0x"]
+[ext_resource type="Texture2D" uid="uid://cbq1d1aoohgjd" path="res://res/img/iria/viburnum opulus 07.png" id="7_cykdj"]
+[ext_resource type="Texture2D" uid="uid://cqn237q2elltv" path="res://res/img/iria/viburnum opulus 08.png" id="8_ix3no"]
+[ext_resource type="Texture2D" uid="uid://hegb7m2mjieb" path="res://res/img/iria/viburnum opulus 09.png" id="9_5o0ee"]
+[ext_resource type="Texture2D" uid="uid://mvsw6pn280at" path="res://res/img/iria/viburnum opulus 10.png" id="10_wfn3t"]
+[ext_resource type="Texture2D" uid="uid://djbt36e8tmhpf" path="res://res/img/iria/viburnum opulus 11.png" id="11_gujgx"]
+[ext_resource type="Texture2D" uid="uid://bllv5tg7gjpx8" path="res://res/img/iria/viburnum opulus 12.png" id="12_yymeo"]
+[ext_resource type="Texture2D" uid="uid://dbfob5huy48s" path="res://res/img/iria/viburnum opulus 13.png" id="13_lct6x"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="14_8j0eb"]
+
+[resource]
+script = ExtResource("14_8j0eb")
+common_name = "mundillo"
+scientific_name = "[i]Viburnum opulus[br]Adoxaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_22nf6"), ExtResource("2_qyehn"), ExtResource("3_105uc"), ExtResource("4_uxnlr"), ExtResource("5_24u43"), ExtResource("6_hwa0x"), ExtResource("7_cykdj"), ExtResource("8_ix3no"), ExtResource("9_5o0ee"), ExtResource("10_wfn3t"), ExtResource("11_gujgx"), ExtResource("12_yymeo"), ExtResource("13_lct6x")])
+color1 = Color(0.7387, 0.89, 0.77904665, 1)
+color2 = Color(0.65, 0.2925, 0.3163333, 1)
+color3 = Color(0.053999998, 0.27, 0.14400002, 1)

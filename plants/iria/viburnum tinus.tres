@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://dtfvbxo3peurt"]
+
+[ext_resource type="Texture2D" uid="uid://dfsjur4dkmuvg" path="res://res/img/iria/viburnum tinus 01.png" id="1_ek7gd"]
+[ext_resource type="Texture2D" uid="uid://bsco5ebxxnecq" path="res://res/img/iria/viburnum tinus 02.png" id="2_tr5xy"]
+[ext_resource type="Texture2D" uid="uid://co0ec2345eifj" path="res://res/img/iria/viburnum tinus 03.png" id="3_8uttn"]
+[ext_resource type="Texture2D" uid="uid://8b405iv7gfh6" path="res://res/img/iria/viburnum tinus 04.png" id="4_pt8x7"]
+[ext_resource type="Texture2D" uid="uid://p4n55hm18ts6" path="res://res/img/iria/viburnum tinus 05.png" id="5_qvddl"]
+[ext_resource type="Texture2D" uid="uid://ckbivnafg65g" path="res://res/img/iria/viburnum tinus 06.png" id="6_1yphb"]
+[ext_resource type="Texture2D" uid="uid://c8img3hud81bq" path="res://res/img/iria/viburnum tinus 07.png" id="7_lbvxb"]
+[ext_resource type="Texture2D" uid="uid://v315ytrrfoep" path="res://res/img/iria/viburnum tinus 08.png" id="8_wl73v"]
+[ext_resource type="Texture2D" uid="uid://bpe2l3ypihf8l" path="res://res/img/iria/viburnum tinus 09.png" id="9_yu244"]
+[ext_resource type="Texture2D" uid="uid://dkxn7lse6js76" path="res://res/img/iria/viburnum tinus 10.png" id="10_o3qtn"]
+[ext_resource type="Texture2D" uid="uid://dwbmslvmsorww" path="res://res/img/iria/viburnum tinus 11.png" id="11_6ajvy"]
+[ext_resource type="Texture2D" uid="uid://npjvt8fd4ti3" path="res://res/img/iria/viburnum tinus 12.png" id="12_dju2u"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="14_dl33j"]
+
+[resource]
+script = ExtResource("14_dl33j")
+common_name = "durillo"
+scientific_name = "[i]Viburnum tinus[br]Adoxaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_ek7gd"), ExtResource("2_tr5xy"), ExtResource("3_8uttn"), ExtResource("4_pt8x7"), ExtResource("5_qvddl"), ExtResource("6_1yphb"), ExtResource("7_lbvxb"), ExtResource("8_wl73v"), ExtResource("9_yu244"), ExtResource("10_o3qtn"), ExtResource("11_6ajvy"), ExtResource("12_dju2u")])
+color1 = Color(0.7372549, 0.8901961, 0.78039217, 1)
+color2 = Color(0.40300003, 0.39000002, 0.65, 1)
+color3 = Color(0.043999996, 0.22, 0.11733335, 1)

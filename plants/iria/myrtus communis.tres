@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://dhkmn2asbgxeo"]
+
+[ext_resource type="Texture2D" uid="uid://cqg73kdqcjtef" path="res://res/img/iria/myrtus communis 01.png" id="1_708ub"]
+[ext_resource type="Texture2D" uid="uid://d3o2q3xp4gbt6" path="res://res/img/iria/myrtus communis 02.png" id="2_3cl25"]
+[ext_resource type="Texture2D" uid="uid://c6vcbb3ww6bpq" path="res://res/img/iria/myrtus communis 03.png" id="3_cmp4v"]
+[ext_resource type="Texture2D" uid="uid://c67xt8kms82in" path="res://res/img/iria/myrtus communis 04.png" id="4_jasos"]
+[ext_resource type="Texture2D" uid="uid://b8fgjyeexd56e" path="res://res/img/iria/myrtus communis 05.png" id="5_maqgh"]
+[ext_resource type="Texture2D" uid="uid://bojmt02mhrxdu" path="res://res/img/iria/myrtus communis 06.png" id="6_g0dfr"]
+[ext_resource type="Texture2D" uid="uid://covagwwldwxrs" path="res://res/img/iria/myrtus communis 07.png" id="7_63unh"]
+[ext_resource type="Texture2D" uid="uid://b2m8i0cbwnk5p" path="res://res/img/iria/myrtus communis 10.png" id="8_tpmwm"]
+[ext_resource type="Texture2D" uid="uid://sn8fs58nwkas" path="res://res/img/iria/myrtus communis 08.png" id="9_s61dv"]
+[ext_resource type="Texture2D" uid="uid://nkppc5gxis5y" path="res://res/img/iria/myrtus communis 09.png" id="10_n4cqe"]
+[ext_resource type="Texture2D" uid="uid://bfbdgt8k1ceui" path="res://res/img/iria/myrtus communis 11.png" id="11_ko8ve"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="12_7onm8"]
+
+[resource]
+script = ExtResource("12_7onm8")
+common_name = "arrayán"
+scientific_name = "[i]Myrtus communis[br]Myrtaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_708ub"), ExtResource("2_3cl25"), ExtResource("3_cmp4v"), ExtResource("4_jasos"), ExtResource("5_maqgh"), ExtResource("6_g0dfr"), ExtResource("7_63unh"), ExtResource("8_tpmwm"), ExtResource("9_s61dv"), ExtResource("10_n4cqe"), ExtResource("11_ko8ve")])
+color1 = Color(0.8929019, 0.9156552, 0.7923915, 1)
+color2 = Color(0.2925, 0.65, 0.35208327, 1)
+color3 = Color(0.17066665, 0.08, 0.4, 1)

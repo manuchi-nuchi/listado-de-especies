@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://cncb6khjwiuqj"]
+
+[ext_resource type="Texture2D" uid="uid://bk3kw8reqfavn" path="res://res/img/iria/brachychiton rupestris 01.png" id="1_hhycx"]
+[ext_resource type="Texture2D" uid="uid://bwb43x1n2vmoo" path="res://res/img/iria/brachychiton rupestris 02.png" id="2_yuk0g"]
+[ext_resource type="Texture2D" uid="uid://bjtbbt3gqi6f" path="res://res/img/iria/brachychiton rupestris 04.png" id="3_fqn7m"]
+[ext_resource type="Texture2D" uid="uid://5s4ronpormgl" path="res://res/img/iria/brachychiton rupestris 05.png" id="4_t7yca"]
+[ext_resource type="Texture2D" uid="uid://7auopovknvam" path="res://res/img/iria/brachychiton rupestris 06.png" id="5_ac6sl"]
+[ext_resource type="Texture2D" uid="uid://c31j4tnpqwaha" path="res://res/img/iria/brachychiton rupestris 07.png" id="6_dst3y"]
+[ext_resource type="Texture2D" uid="uid://hyb2amku20sf" path="res://res/img/iria/brachychiton rupestris 08.png" id="7_4llda"]
+[ext_resource type="Texture2D" uid="uid://dg48k07coggm1" path="res://res/img/iria/brachychiton rupestris 09.png" id="8_rbdyu"]
+[ext_resource type="Texture2D" uid="uid://b32jy75ll6dn" path="res://res/img/iria/brachychiton rupestris 10.png" id="9_ur4ym"]
+[ext_resource type="Texture2D" uid="uid://dbvx5tr0nqawa" path="res://res/img/iria/brachychiton rupestris 11.png" id="10_reyby"]
+[ext_resource type="Texture2D" uid="uid://b1xqq5e2doufb" path="res://res/img/iria/brachychiton rupestris 12.png" id="11_oiva3"]
+[ext_resource type="Texture2D" uid="uid://bs3je2lmr8rk4" path="res://res/img/iria/brachychiton rupestris 03.png" id="12_aopft"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="14_p8w50"]
+
+[resource]
+script = ExtResource("14_p8w50")
+common_name = "árbol botella"
+scientific_name = "[i]Brachychiton rupestris[br]Malvaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_hhycx"), ExtResource("2_yuk0g"), ExtResource("3_fqn7m"), ExtResource("4_t7yca"), ExtResource("5_ac6sl"), ExtResource("6_dst3y"), ExtResource("7_4llda"), ExtResource("8_rbdyu"), ExtResource("9_ur4ym"), ExtResource("10_reyby"), ExtResource("11_oiva3"), ExtResource("12_aopft")])
+color1 = Color(0.79669833, 0.89, 0.7387, 1)
+color2 = Color(0.65, 0.2925, 0.2925, 1)
+color3 = Color(0.4, 0.08, 0.14400008, 1)

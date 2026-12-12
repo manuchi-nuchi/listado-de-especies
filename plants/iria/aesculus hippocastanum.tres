@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://bqagsbo5vsdhp"]
+
+[ext_resource type="Texture2D" uid="uid://dgler3kjat50" path="res://res/img/iria/aesculus hippocastanum 01.png" id="1_pavik"]
+[ext_resource type="Texture2D" uid="uid://dl06f0opgdp0g" path="res://res/img/iria/aesculus hippocastanum 02.png" id="2_pavik"]
+[ext_resource type="Texture2D" uid="uid://gokrq5y1y7tf" path="res://res/img/iria/aesculus hippocastanum 13.png" id="2_t5msv"]
+[ext_resource type="Texture2D" uid="uid://cvl6730cmkjd5" path="res://res/img/iria/aesculus hippocastanum 14.png" id="3_ceeso"]
+[ext_resource type="Texture2D" uid="uid://dtd3vkm1otvst" path="res://res/img/iria/aesculus hippocastanum 03.png" id="3_t5msv"]
+[ext_resource type="Texture2D" uid="uid://cv53lk0ef0h0m" path="res://res/img/iria/aesculus hippocastanum 15.png" id="4_8f47i"]
+[ext_resource type="Texture2D" uid="uid://b2vaov3jtfdd5" path="res://res/img/iria/aesculus hippocastanum 04.png" id="4_ceeso"]
+[ext_resource type="Texture2D" uid="uid://b2b4vauec0oo1" path="res://res/img/iria/aesculus hippocastanum 05.png" id="5_8f47i"]
+[ext_resource type="Texture2D" uid="uid://dm4vrlwh0tumw" path="res://res/img/iria/aesculus hippocastanum 06.png" id="6_ulfha"]
+[ext_resource type="Texture2D" uid="uid://dv62q5hkgnobi" path="res://res/img/iria/aesculus hippocastanum 07.png" id="7_a6hil"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="7_vwngm"]
+[ext_resource type="Texture2D" uid="uid://bk8fxwki5crht" path="res://res/img/iria/aesculus hippocastanum 08.png" id="8_acmd3"]
+[ext_resource type="Texture2D" uid="uid://dwxyhxppawv08" path="res://res/img/iria/aesculus hippocastanum 09.png" id="9_6jna7"]
+[ext_resource type="Texture2D" uid="uid://doaj5nuu0dayc" path="res://res/img/iria/aesculus hippocastanum 10.png" id="10_fbk1i"]
+[ext_resource type="Texture2D" uid="uid://cau8i6gesy2bk" path="res://res/img/iria/aesculus hippocastanum 11.png" id="11_q1i3o"]
+[ext_resource type="Texture2D" uid="uid://cko67wdxj207i" path="res://res/img/iria/aesculus hippocastanum 12.png" id="12_xobrn"]
+
+[resource]
+script = ExtResource("7_vwngm")
+common_name = "castaño de Indias"
+scientific_name = "[i]Aesculus hippocastanum[br]Sapindaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_pavik"), ExtResource("2_t5msv"), ExtResource("3_ceeso"), ExtResource("4_8f47i"), ExtResource("4_ceeso"), ExtResource("2_pavik"), ExtResource("3_t5msv"), ExtResource("5_8f47i"), ExtResource("6_ulfha"), ExtResource("7_a6hil"), ExtResource("8_acmd3"), ExtResource("9_6jna7"), ExtResource("10_fbk1i"), ExtResource("11_q1i3o"), ExtResource("12_xobrn")])
+color1 = Color(0.89, 0.7387, 0.867305, 1)
+color2 = Color(0.2925, 0.65, 0.30441663, 1)
+color3 = Color(0.4, 0.08, 0.08, 1)

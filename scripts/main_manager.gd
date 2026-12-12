@@ -5,6 +5,7 @@ extends Node
 @export var labels: Array[SpeciesLabel]
 @export var scientific_name_label: RichTextLabel
 @export var image: TextureRect
+@export var image2: TextureRect
 
 @export var bg: CanvasItem
 @export var watercolor: CanvasItem
@@ -52,6 +53,7 @@ func set_species() -> void:
 
 	scientific_name_label.text = current_plant.scientific_name
 	image.texture = current_plant.image
+	image2.texture = current_plant.image
 
 	set_colors()
 
@@ -63,9 +65,11 @@ func set_colors() -> void:
 
 func next_image() -> void:
 	image.texture = current_plant.next_image
+	image2.texture = image.texture
 
 func previous_image() -> void:
 	image.texture = current_plant.previous_image
+	image2.texture = image.texture
 
 func _unhandled_input(event: InputEvent) -> void:
 	if Globals.changing_scene:

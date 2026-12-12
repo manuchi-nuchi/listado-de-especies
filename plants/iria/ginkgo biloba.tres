@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://b00luhj2v8n5b"]
+
+[ext_resource type="Texture2D" uid="uid://brrx28u5df0p1" path="res://res/img/iria/ginkgo biloba 01.png" id="1_gm7rf"]
+[ext_resource type="Texture2D" uid="uid://c2pn3i8jxm35k" path="res://res/img/iria/ginkgo biloba 02.png" id="2_8422i"]
+[ext_resource type="Texture2D" uid="uid://bjytc8yul4cdk" path="res://res/img/iria/ginkgo biloba 03.png" id="3_p2vma"]
+[ext_resource type="Texture2D" uid="uid://drvk0uihpcr8y" path="res://res/img/iria/ginkgo biloba 04.png" id="4_onp0m"]
+[ext_resource type="Texture2D" uid="uid://nr5prpxi6fp0" path="res://res/img/iria/ginkgo biloba 05.png" id="5_hmij1"]
+[ext_resource type="Texture2D" uid="uid://objglkcwow7a" path="res://res/img/iria/ginkgo biloba 06.png" id="6_6djnf"]
+[ext_resource type="Texture2D" uid="uid://b2alxdx5j1q75" path="res://res/img/iria/ginkgo biloba 07.png" id="7_jnpj0"]
+[ext_resource type="Texture2D" uid="uid://ccxx3kbr8sydk" path="res://res/img/iria/ginkgo biloba 08.png" id="8_cpxyo"]
+[ext_resource type="Texture2D" uid="uid://cxkyalr0tqst3" path="res://res/img/iria/ginkgo biloba 09.png" id="9_26pac"]
+[ext_resource type="Texture2D" uid="uid://bfdbh2v6sxd8y" path="res://res/img/iria/ginkgo biloba 10.png" id="10_ucbom"]
+[ext_resource type="Texture2D" uid="uid://c8bl7c306yfpq" path="res://res/img/iria/ginkgo biloba 11.png" id="11_htsty"]
+[ext_resource type="Texture2D" uid="uid://de7q68ei8xrxy" path="res://res/img/iria/ginkgo biloba 12.png" id="12_a8unv"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="13_26pac"]
+[ext_resource type="Texture2D" uid="uid://b0sp52km50t3k" path="res://res/img/iria/ginkgo biloba 13.png" id="13_xwh7s"]
+[ext_resource type="Texture2D" uid="uid://cme5478p7qes1" path="res://res/img/iria/ginkgo biloba 14.png" id="14_6qam2"]
+[ext_resource type="Texture2D" uid="uid://cmym7jan0vm4x" path="res://res/img/iria/ginkgo biloba 15.png" id="15_0pfrq"]
+[ext_resource type="Texture2D" uid="uid://rrm4a3ywtrj1" path="res://res/img/iria/ginkgo biloba 16.png" id="16_4a7bb"]
+
+[resource]
+script = ExtResource("13_26pac")
+common_name = "ginkgo"
+scientific_name = "[i]Ginkgo biloba[br]Ginkgoaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_gm7rf"), ExtResource("2_8422i"), ExtResource("3_p2vma"), ExtResource("4_onp0m"), ExtResource("5_hmij1"), ExtResource("6_6djnf"), ExtResource("7_jnpj0"), ExtResource("8_cpxyo"), ExtResource("9_26pac"), ExtResource("10_ucbom"), ExtResource("11_htsty"), ExtResource("12_a8unv"), ExtResource("13_xwh7s"), ExtResource("14_6qam2"), ExtResource("15_0pfrq"), ExtResource("16_4a7bb")])
+color1 = Color(0.7387, 0.89, 0.75887334, 1)
+color2 = Color(0.84, 0.66976, 0.2016, 1)
+color3 = Color(0.34, 0.1462, 0.24633004, 1)

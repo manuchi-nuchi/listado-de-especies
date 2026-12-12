@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="SpeciesList" format=3 uid="uid://m23ytlinbfc5"]
+
+[ext_resource type="Script" uid="uid://bkrjecbd0rkxf" path="res://scripts/species_list.gd" id="1_3igfp"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="2_u0543"]
+[ext_resource type="Resource" uid="uid://bqagsbo5vsdhp" path="res://plants/iria/aesculus hippocastanum.tres" id="3_vgh8t"]
+[ext_resource type="Resource" uid="uid://bs4ali7k0amt4" path="res://plants/iria/brachychiton populneus.tres" id="4_r7nl6"]
+[ext_resource type="Resource" uid="uid://cncb6khjwiuqj" path="res://plants/iria/brachychiton rupestris.tres" id="5_wfceq"]
+[ext_resource type="Resource" uid="uid://cagme26i7j54t" path="res://plants/iria/celtis australis.tres" id="6_jxpj0"]
+[ext_resource type="Resource" uid="uid://d2odess8i1dld" path="res://plants/iria/cercis siliquastrum.tres" id="7_p5b8t"]
+[ext_resource type="Resource" uid="uid://c2ca4oj8hswn" path="res://plants/iria/deutzia scabra.tres" id="8_6lr6o"]
+[ext_resource type="Resource" uid="uid://ugcjymnhagdm" path="res://plants/iria/euonymus japonicus.tres" id="9_3igfp"]
+[ext_resource type="Resource" uid="uid://b00luhj2v8n5b" path="res://plants/iria/ginkgo biloba.tres" id="10_u0543"]
+[ext_resource type="Resource" uid="uid://cqoh3a88y2y20" path="res://plants/iria/hibiscus syriacus.tres" id="11_ih60b"]
+[ext_resource type="Resource" uid="uid://dhkmn2asbgxeo" path="res://plants/iria/myrtus communis.tres" id="12_2oc6o"]
+[ext_resource type="Resource" uid="uid://lwgs1f8okoil" path="res://plants/iria/nerium oleander.tres" id="13_4g0al"]
+[ext_resource type="Resource" uid="uid://do7p5hfyhn2g7" path="res://plants/iria/prunus cerasifera var pissardii.tres" id="14_cxxno"]
+[ext_resource type="Resource" uid="uid://cul56ti2hxo2b" path="res://plants/iria/pyracantha coccinea.tres" id="15_wxatj"]
+[ext_resource type="Resource" uid="uid://dcf1ji4c5us5" path="res://plants/iria/viburnum opulus.tres" id="16_xlunj"]
+[ext_resource type="Resource" uid="uid://dtfvbxo3peurt" path="res://plants/iria/viburnum tinus.tres" id="17_a615i"]
+
+[resource]
+script = ExtResource("1_3igfp")
+species = Array[ExtResource("2_u0543")]([ExtResource("3_vgh8t"), ExtResource("4_r7nl6"), ExtResource("5_wfceq"), ExtResource("6_jxpj0"), ExtResource("7_p5b8t"), ExtResource("8_6lr6o"), ExtResource("9_3igfp"), ExtResource("10_u0543"), ExtResource("11_ih60b"), ExtResource("12_2oc6o"), ExtResource("13_4g0al"), ExtResource("14_cxxno"), ExtResource("15_wxatj"), ExtResource("16_xlunj"), ExtResource("17_a615i")])

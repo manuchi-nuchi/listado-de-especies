@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://lwgs1f8okoil"]
+
+[ext_resource type="Texture2D" uid="uid://bs0gxyblxx6hv" path="res://res/img/iria/nerium oleander 01.png" id="1_bbloh"]
+[ext_resource type="Texture2D" uid="uid://cw7ecjhbpr51r" path="res://res/img/iria/nerium oleander 02.png" id="2_hmg7n"]
+[ext_resource type="Texture2D" uid="uid://bee8b4aflyj28" path="res://res/img/iria/nerium oleander 03.png" id="3_tl046"]
+[ext_resource type="Texture2D" uid="uid://d0georbcekkg3" path="res://res/img/iria/nerium oleander 04.png" id="4_jayhb"]
+[ext_resource type="Texture2D" uid="uid://sg681rpfox0j" path="res://res/img/iria/nerium oleander 05.png" id="5_nu5vb"]
+[ext_resource type="Texture2D" uid="uid://c3xy7n55rn7qk" path="res://res/img/iria/nerium oleander 06.png" id="6_70ege"]
+[ext_resource type="Texture2D" uid="uid://dqo2l8jsrs708" path="res://res/img/iria/nerium oleander 07.png" id="7_7on1q"]
+[ext_resource type="Texture2D" uid="uid://bh1yvcbpt5wpq" path="res://res/img/iria/nerium oleander 08.png" id="8_ilfya"]
+[ext_resource type="Texture2D" uid="uid://de5sva3s2exu3" path="res://res/img/iria/nerium oleander 09.png" id="9_qhig5"]
+[ext_resource type="Texture2D" uid="uid://chp833rdysw20" path="res://res/img/iria/nerium oleander 10.png" id="10_pwfni"]
+[ext_resource type="Texture2D" uid="uid://cfifk2esvbkod" path="res://res/img/iria/nerium oleander 11.png" id="11_7o8qi"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="12_ilfya"]
+[ext_resource type="Texture2D" uid="uid://dqjjn77p3evc1" path="res://res/img/iria/nerium oleander 12.png" id="12_l2dyk"]
+[ext_resource type="Texture2D" uid="uid://cp7ke1qqwgnw3" path="res://res/img/iria/nerium oleander 13.png" id="13_ncv2x"]
+[ext_resource type="Texture2D" uid="uid://c2718hi32ppxq" path="res://res/img/iria/nerium oleander 14.png" id="14_akjy8"]
+[ext_resource type="Texture2D" uid="uid://duhmiqioa8fpm" path="res://res/img/iria/nerium oleander 15.png" id="15_wpvd7"]
+
+[resource]
+script = ExtResource("12_ilfya")
+common_name = "adelfa"
+scientific_name = "[i]Nerium oleander[br]Apocynaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_bbloh"), ExtResource("2_hmg7n"), ExtResource("3_tl046"), ExtResource("4_jayhb"), ExtResource("5_nu5vb"), ExtResource("6_70ege"), ExtResource("7_7on1q"), ExtResource("8_ilfya"), ExtResource("9_qhig5"), ExtResource("10_pwfni"), ExtResource("11_7o8qi"), ExtResource("12_l2dyk"), ExtResource("13_ncv2x"), ExtResource("14_akjy8"), ExtResource("15_wpvd7")])
+color1 = Color(0.8867046, 0.73453057, 0.84866, 1)
+color2 = Color(0.2925, 0.65, 0.38783333, 1)
+color3 = Color(0.4, 0.16, 0.08, 1)

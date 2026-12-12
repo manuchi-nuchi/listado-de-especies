@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://ugcjymnhagdm"]
+
+[ext_resource type="Texture2D" uid="uid://drgar15dm0ec0" path="res://res/img/iria/euonymus japonicus 01.png" id="1_523q5"]
+[ext_resource type="Texture2D" uid="uid://bf800n8reoros" path="res://res/img/iria/euonymus japonicus 02.png" id="2_6s2r1"]
+[ext_resource type="Texture2D" uid="uid://dvl8y7spuu3lx" path="res://res/img/iria/euonymus japonicus 03.png" id="3_qvwck"]
+[ext_resource type="Texture2D" uid="uid://bitbvdelyms0e" path="res://res/img/iria/euonymus japonicus 04.png" id="4_f5q4x"]
+[ext_resource type="Texture2D" uid="uid://di27jfrubfoug" path="res://res/img/iria/euonymus japonicus 05.png" id="5_naxg5"]
+[ext_resource type="Texture2D" uid="uid://c31rbffd6t5cu" path="res://res/img/iria/euonymus japonicus 06.png" id="6_6bt7a"]
+[ext_resource type="Texture2D" uid="uid://5jk0chcc6pq2" path="res://res/img/iria/euonymus japonicus 11.png" id="6_6s2r1"]
+[ext_resource type="Texture2D" uid="uid://tlgs4i6ue8k7" path="res://res/img/iria/euonymus japonicus 07.png" id="7_nljkj"]
+[ext_resource type="Texture2D" uid="uid://3qw42283ritb" path="res://res/img/iria/euonymus japonicus 08.png" id="8_bu1qt"]
+[ext_resource type="Texture2D" uid="uid://ctcut8ekx7v83" path="res://res/img/iria/euonymus japonicus 09.png" id="9_0mtf0"]
+[ext_resource type="Texture2D" uid="uid://dv7h5csq8ehjd" path="res://res/img/iria/euonymus japonicus 10.png" id="10_bsd7m"]
+[ext_resource type="Texture2D" uid="uid://bknh2ilevquh2" path="res://res/img/iria/euonymus japonicus 12.png" id="12_qvwck"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="13_5pb5j"]
+
+[resource]
+script = ExtResource("13_5pb5j")
+common_name = "bonetero"
+scientific_name = "[i]Euonymus japonicus[br]Celastraceae[/i]"
+images = Array[Texture2D]([ExtResource("1_523q5"), ExtResource("2_6s2r1"), ExtResource("3_qvwck"), ExtResource("4_f5q4x"), ExtResource("5_naxg5"), ExtResource("6_6s2r1"), ExtResource("6_6bt7a"), ExtResource("7_nljkj"), ExtResource("8_bu1qt"), ExtResource("9_0mtf0"), ExtResource("10_bsd7m"), ExtResource("12_qvwck")])
+color1 = Color(0.9480371, 0.8391138, 0.7951571, 1)
+color2 = Color(0.7330934, 0.74, 0.3256, 1)
+color3 = Color(0.0684, 0.36, 0.17046006, 1)

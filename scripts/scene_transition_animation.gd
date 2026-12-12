@@ -32,6 +32,8 @@ func play_scene_transition() -> void:
 	Globals.changing_scene = true
 
 	await fade_in()
+	
+	get_tree().quit()
 
 	change_scene()
 

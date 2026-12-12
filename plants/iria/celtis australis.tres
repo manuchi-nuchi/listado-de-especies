@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://cagme26i7j54t"]
+
+[ext_resource type="Texture2D" uid="uid://c3ne4n0hma200" path="res://res/img/iria/celtis australis 01.png" id="1_s60nl"]
+[ext_resource type="Texture2D" uid="uid://b7nar2e1ni8sh" path="res://res/img/iria/celtis australis 02.png" id="2_yn7jn"]
+[ext_resource type="Texture2D" uid="uid://cxi7c6wlo3kj0" path="res://res/img/iria/celtis australis 03.png" id="3_v7nsp"]
+[ext_resource type="Texture2D" uid="uid://b5po16cv0xpcl" path="res://res/img/iria/celtis australis 04.png" id="4_jguov"]
+[ext_resource type="Texture2D" uid="uid://b41qgcsq1gvqm" path="res://res/img/iria/celtis australis 05.png" id="5_mbpdt"]
+[ext_resource type="Texture2D" uid="uid://cc31bo2jxy507" path="res://res/img/iria/celtis australis 06.png" id="6_ykktw"]
+[ext_resource type="Texture2D" uid="uid://3pfb0qpkofv7" path="res://res/img/iria/celtis australis 07.png" id="7_ahbio"]
+[ext_resource type="Texture2D" uid="uid://swa5yc7dg78u" path="res://res/img/iria/celtis australis 08.png" id="8_s6o41"]
+[ext_resource type="Texture2D" uid="uid://dlle02rmfqcgw" path="res://res/img/iria/celtis australis 09.png" id="9_cdbh1"]
+[ext_resource type="Texture2D" uid="uid://mmg16317k2xa" path="res://res/img/iria/celtis australis 10.png" id="10_klbvd"]
+[ext_resource type="Texture2D" uid="uid://ccjnj2axjk34e" path="res://res/img/iria/celtis australis 12.png" id="11_sjdmq"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="13_sdkul"]
+
+[resource]
+script = ExtResource("13_sdkul")
+common_name = "almez"
+scientific_name = "[i]Celtis australis[br]Cannabaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_s60nl"), ExtResource("2_yn7jn"), ExtResource("3_v7nsp"), ExtResource("4_jguov"), ExtResource("5_mbpdt"), ExtResource("6_ykktw"), ExtResource("7_ahbio"), ExtResource("8_s6o41"), ExtResource("9_cdbh1"), ExtResource("10_klbvd"), ExtResource("11_sjdmq")])
+color1 = Color(0.88747835, 0.89, 0.7387, 1)
+color2 = Color(0.2925, 0.65, 0.38783333, 1)
+color3 = Color(0.11733337, 0.08, 0.4, 1)

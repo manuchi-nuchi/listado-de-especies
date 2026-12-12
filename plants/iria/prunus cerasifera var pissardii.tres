@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://do7p5hfyhn2g7"]
+
+[ext_resource type="Texture2D" uid="uid://cwwtujp2vvmgh" path="res://res/img/iria/prunus cerasifera 01.png" id="1_x1qkg"]
+[ext_resource type="Texture2D" uid="uid://bbioby5eesspq" path="res://res/img/iria/prunus cerasifera 02.png" id="2_r6886"]
+[ext_resource type="Texture2D" uid="uid://juabigd3f5ee" path="res://res/img/iria/prunus cerasifera 03.png" id="3_22wl0"]
+[ext_resource type="Texture2D" uid="uid://b620e333soafh" path="res://res/img/iria/prunus cerasifera 04.png" id="4_20xpx"]
+[ext_resource type="Texture2D" uid="uid://dawhx0u6oknxm" path="res://res/img/iria/prunus cerasifera 05.png" id="5_cxold"]
+[ext_resource type="Texture2D" uid="uid://dloj62455rg7f" path="res://res/img/iria/prunus cerasifera 06.png" id="6_06mr7"]
+[ext_resource type="Texture2D" uid="uid://ggy5n5sakuqb" path="res://res/img/iria/prunus cerasifera 07.png" id="7_g4a7a"]
+[ext_resource type="Texture2D" uid="uid://dr0f86itrfnuu" path="res://res/img/iria/prunus cerasifera 08.png" id="8_qyerf"]
+[ext_resource type="Texture2D" uid="uid://btvki1bd85fme" path="res://res/img/iria/prunus cerasifera 09.png" id="9_f1g3x"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="16_f5i45"]
+
+[resource]
+script = ExtResource("16_f5i45")
+common_name = "ciruelo rojo"
+scientific_name = "[i]Prunus cerasifera[/i] var. Pissardii[i][br]Rosaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_x1qkg"), ExtResource("2_r6886"), ExtResource("3_22wl0"), ExtResource("4_20xpx"), ExtResource("5_cxold"), ExtResource("6_06mr7"), ExtResource("7_g4a7a"), ExtResource("8_qyerf"), ExtResource("9_f1g3x")])
+color1 = Color(0.9219569, 0.81572545, 0.89366686, 1)
+color2 = Color(0.7011061, 0.32670942, 0.42423445, 1)
+color3 = Color(0.27, 0.0378, 0.18485996, 1)

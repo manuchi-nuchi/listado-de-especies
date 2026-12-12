@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://cul56ti2hxo2b"]
+
+[ext_resource type="Texture2D" uid="uid://cw8jaf52j7cww" path="res://res/img/iria/pyracantha coccinea 01.png" id="1_r0lqf"]
+[ext_resource type="Texture2D" uid="uid://22ex1rg5vg2w" path="res://res/img/iria/pyracantha coccinea 02.png" id="2_52w8i"]
+[ext_resource type="Texture2D" uid="uid://d0boui41iqr1o" path="res://res/img/iria/pyracantha coccinea 03.png" id="3_cdm63"]
+[ext_resource type="Texture2D" uid="uid://dsxsjq38gxfxa" path="res://res/img/iria/pyracantha coccinea 20.png" id="4_8lyd7"]
+[ext_resource type="Texture2D" uid="uid://b0lhlvptww1fj" path="res://res/img/iria/pyracantha coccinea 04.png" id="5_vbn8l"]
+[ext_resource type="Texture2D" uid="uid://biykxn0dhh7x8" path="res://res/img/iria/pyracantha coccinea 05.png" id="6_mcjh4"]
+[ext_resource type="Texture2D" uid="uid://ck4mf2wx33iea" path="res://res/img/iria/pyracantha coccinea 06.png" id="7_t0u33"]
+[ext_resource type="Texture2D" uid="uid://b7rdrf2hiifoo" path="res://res/img/iria/pyracantha coccinea 07.png" id="8_ga5ra"]
+[ext_resource type="Texture2D" uid="uid://cp65ly02sg8hx" path="res://res/img/iria/pyracantha coccinea 08.png" id="9_prxn0"]
+[ext_resource type="Texture2D" uid="uid://gbnvcu4ioqpc" path="res://res/img/iria/pyracantha coccinea 09.png" id="10_lgscp"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="10_mcjh4"]
+[ext_resource type="Texture2D" uid="uid://bhtvsvjkmqa1g" path="res://res/img/iria/pyracantha coccinea 10.png" id="11_qcuyk"]
+[ext_resource type="Texture2D" uid="uid://gsxa87q4dlgo" path="res://res/img/iria/pyracantha coccinea 11.png" id="12_ur0wb"]
+[ext_resource type="Texture2D" uid="uid://dfuekwnjwmr3h" path="res://res/img/iria/pyracantha coccinea 12.png" id="13_602un"]
+
+[resource]
+script = ExtResource("10_mcjh4")
+common_name = "piracanta"
+scientific_name = "[i]Pyracantha coccinea[br]Rosaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_r0lqf"), ExtResource("2_52w8i"), ExtResource("3_cdm63"), ExtResource("4_8lyd7"), ExtResource("5_vbn8l"), ExtResource("6_mcjh4"), ExtResource("7_t0u33"), ExtResource("8_ga5ra"), ExtResource("9_prxn0"), ExtResource("10_lgscp"), ExtResource("11_qcuyk"), ExtResource("12_ur0wb"), ExtResource("13_602un")])
+color1 = Color(0.82120204, 0.91067886, 0.781734, 1)
+color2 = Color(0.74, 0.29044998, 0.1406, 1)
+color3 = Color(0.24, 0.047999997, 0.092799954, 1)

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://cqoh3a88y2y20"]
+
+[ext_resource type="Texture2D" uid="uid://nbo3b78h0m11" path="res://res/img/iria/hibiscus syriacus 01.png" id="1_p83ul"]
+[ext_resource type="Texture2D" uid="uid://r4rw6v58ou0i" path="res://res/img/iria/hibiscus syriacus 02.png" id="2_rtyqd"]
+[ext_resource type="Texture2D" uid="uid://cncht7joh7mdm" path="res://res/img/iria/hibiscus syriacus 03.png" id="3_3ak3w"]
+[ext_resource type="Texture2D" uid="uid://buo5ss312cioj" path="res://res/img/iria/hibiscus syriacus 04.png" id="4_bmx5t"]
+[ext_resource type="Texture2D" uid="uid://lfkts5rgg43t" path="res://res/img/iria/hibiscus syriacus 05.png" id="5_5t083"]
+[ext_resource type="Texture2D" uid="uid://c4m6o16vdkeqv" path="res://res/img/iria/hibiscus syriacus 06.png" id="6_yva2m"]
+[ext_resource type="Texture2D" uid="uid://ftktbc56h1wi" path="res://res/img/iria/hibiscus syriacus 07.png" id="7_gq33t"]
+[ext_resource type="Texture2D" uid="uid://dr4gvxkk3b60m" path="res://res/img/iria/hibiscus syriacus 08.png" id="8_w7e38"]
+[ext_resource type="Texture2D" uid="uid://cadh7armiumrp" path="res://res/img/iria/hibiscus syriacus 09.png" id="9_n41ne"]
+[ext_resource type="Texture2D" uid="uid://dbdy6leellx05" path="res://res/img/iria/hibiscus syriacus 10.png" id="10_wb88d"]
+[ext_resource type="Texture2D" uid="uid://b0f5e5gt5vrp8" path="res://res/img/iria/hibiscus syriacus 11.png" id="11_162hx"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="14_7a03i"]
+
+[resource]
+script = ExtResource("14_7a03i")
+common_name = "altea"
+scientific_name = "[i]Hibiscus syriacus[br]Malvaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_p83ul"), ExtResource("2_rtyqd"), ExtResource("3_3ak3w"), ExtResource("4_bmx5t"), ExtResource("5_5t083"), ExtResource("6_yva2m"), ExtResource("7_gq33t"), ExtResource("8_w7e38"), ExtResource("9_n41ne"), ExtResource("10_wb88d"), ExtResource("11_162hx")])
+color1 = Color(0.7387, 0.89, 0.7966983, 1)
+color2 = Color(0.65, 0.2925, 0.62020844, 1)
+color3 = Color(0.31, 0.0775, 0.23249997, 1)

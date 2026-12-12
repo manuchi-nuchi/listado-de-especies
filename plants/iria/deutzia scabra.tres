@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Species" format=3 uid="uid://c2ca4oj8hswn"]
+
+[ext_resource type="Texture2D" uid="uid://djvfn7ya41ddb" path="res://res/img/iria/deutzia scabra 01.png" id="1_t451e"]
+[ext_resource type="Texture2D" uid="uid://bu8c3y05phvvu" path="res://res/img/iria/deutzia scabra 02.png" id="2_mfqnj"]
+[ext_resource type="Texture2D" uid="uid://g1wxgc7gb47b" path="res://res/img/iria/deutzia scabra 03.png" id="3_dntrt"]
+[ext_resource type="Texture2D" uid="uid://cwt8ise76k5mr" path="res://res/img/iria/deutzia scabra 04.png" id="4_srv7u"]
+[ext_resource type="Texture2D" uid="uid://b6nprda1foryu" path="res://res/img/iria/deutzia scabra 05.png" id="5_qi75q"]
+[ext_resource type="Texture2D" uid="uid://bowwlf2rsdmbf" path="res://res/img/iria/deutzia scabra 06.png" id="6_p35lc"]
+[ext_resource type="Texture2D" uid="uid://c681aawjo5n11" path="res://res/img/iria/deutzia scabra 07.png" id="7_tgxa0"]
+[ext_resource type="Texture2D" uid="uid://bxblxvbh4cxcx" path="res://res/img/iria/deutzia scabra 08.png" id="8_twie1"]
+[ext_resource type="Texture2D" uid="uid://8y8pmkxd2e85" path="res://res/img/iria/deutzia scabra 09.png" id="9_05im1"]
+[ext_resource type="Texture2D" uid="uid://c5ix5a7f5kik8" path="res://res/img/iria/deutzia scabra 10.png" id="10_3ntya"]
+[ext_resource type="Texture2D" uid="uid://bq1tiejt43vd" path="res://res/img/iria/deutzia scabra 11.png" id="11_g00uk"]
+[ext_resource type="Texture2D" uid="uid://b8eol8b6rcko2" path="res://res/img/iria/deutzia scabra 12.png" id="12_bq335"]
+[ext_resource type="Script" uid="uid://dwnfv67wftwfg" path="res://scripts/species.gd" id="12_g00uk"]
+
+[resource]
+script = ExtResource("12_g00uk")
+common_name = "deúcia"
+scientific_name = "[i]Deutzia scabra[br]Hydrangeaceae[/i]"
+images = Array[Texture2D]([ExtResource("1_t451e"), ExtResource("2_mfqnj"), ExtResource("3_dntrt"), ExtResource("4_srv7u"), ExtResource("5_qi75q"), ExtResource("6_p35lc"), ExtResource("7_tgxa0"), ExtResource("8_twie1"), ExtResource("9_05im1"), ExtResource("10_3ntya"), ExtResource("11_g00uk"), ExtResource("12_bq335")])
+color1 = Color(0.94489044, 0.8699294, 0.9244711, 1)
+color2 = Color(0.433875, 0.65, 0.2795, 1)
+color3 = Color(0.31312507, 0.12887922, 0.052582644, 1)

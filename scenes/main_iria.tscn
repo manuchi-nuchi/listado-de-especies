@@ -1,0 +1,320 @@
+[gd_scene format=3 uid="uid://dbqivrg5urp0g"]
+
+[ext_resource type="Script" uid="uid://bwrky41flc7se" path="res://scripts/main_manager.gd" id="1_2eaoa"]
+[ext_resource type="Resource" uid="uid://m23ytlinbfc5" path="res://plants/iria.tres" id="2_2eaoa"]
+[ext_resource type="Texture2D" uid="uid://f8ytck6gye3g" path="res://res/sprites/watercolor.png" id="3_7sy1s"]
+[ext_resource type="Texture2D" uid="uid://bupc7vb1k7ahg" path="res://res/img/nerium oleander 1.png" id="4_245j4"]
+[ext_resource type="FontFile" uid="uid://crntx07k5mp21" path="res://res/fonts/EBGaramond-VariableFont_wght.ttf" id="5_3g8j0"]
+[ext_resource type="FontFile" uid="uid://l30lbkpk6mio" path="res://res/fonts/EBGaramond-Italic-VariableFont_wght.ttf" id="6_oqdyo"]
+[ext_resource type="PackedScene" uid="uid://qebudc088aj6" path="res://scenes/plant label.tscn" id="7_n5tjg"]
+[ext_resource type="Shader" uid="uid://bxghehd4nxg2s" path="res://shaders/bg_animation.gdshader" id="8_qn4er"]
+
+[sub_resource type="Curve" id="Curve_ig1ou"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0wfyh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sugp2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jyhfs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tbgi4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tefeu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t5ms5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sbwjj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_15t63"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_10gry"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b1niq"]
+
+[sub_resource type="Theme" id="Theme_tbgi4"]
+HScrollBar/styles/grabber = SubResource("StyleBoxEmpty_0wfyh")
+HScrollBar/styles/grabber_highlight = SubResource("StyleBoxEmpty_sugp2")
+HScrollBar/styles/grabber_pressed = SubResource("StyleBoxEmpty_jyhfs")
+HScrollBar/styles/scroll = SubResource("StyleBoxEmpty_tbgi4")
+HScrollBar/styles/scroll_focus = SubResource("StyleBoxEmpty_tefeu")
+VScrollBar/styles/grabber = SubResource("StyleBoxEmpty_t5ms5")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxEmpty_sbwjj")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxEmpty_15t63")
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_10gry")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxEmpty_b1niq")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_choun"]
+noise_type = 3
+frequency = 0.0339
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_85g3d"]
+noise = SubResource("FastNoiseLite_choun")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xt7np"]
+shader = ExtResource("8_qn4er")
+shader_parameter/noise = SubResource("NoiseTexture2D_85g3d")
+shader_parameter/strength = 0.37
+shader_parameter/speed = 0.002
+shader_parameter/alpha = 0.15
+
+[node name="main scene" type="Node2D" unique_id=936190083 node_paths=PackedStringArray("labels", "scientific_name_label", "image", "image2", "bg", "watercolor", "frame", "transition_origin")]
+script = ExtResource("1_2eaoa")
+list = ExtResource("2_2eaoa")
+labels = [NodePath("CanvasLayer/list/species -2"), NodePath("CanvasLayer/list/species -1"), NodePath("CanvasLayer/list/species 0"), NodePath("CanvasLayer/list/species 1"), NodePath("CanvasLayer/list/species 2")]
+scientific_name_label = NodePath("CanvasLayer/details/area/scientific name")
+image = NodePath("CanvasLayer/details/area/img frame color/photo")
+image2 = NodePath("CanvasLayer/details/area/img frame color/photo2")
+bg = NodePath("CanvasLayer/bg color")
+watercolor = NodePath("CanvasLayer/watercolor")
+frame = NodePath("CanvasLayer/details/area/img frame color")
+animation_duration = 0.15
+ease_curve = SubResource("Curve_ig1ou")
+list_selection_scene_path = "uid://mkcp07ehedh5"
+transition_origin = NodePath("CanvasLayer/transition origin")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=404602259]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2128722662]
+
+[node name="bg color" type="ColorRect" parent="CanvasLayer" unique_id=2050172414]
+modulate = Color(0.7529412, 0.8, 0.56078434, 1)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="watercolor" type="TextureRect" parent="CanvasLayer" unique_id=622605061]
+modulate = Color(0.65, 0.50699997, 0.2925, 1)
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("3_7sy1s")
+
+[node name="right frame" type="ColorRect" parent="CanvasLayer" unique_id=205863752]
+custom_minimum_size = Vector2(50, 1080)
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+grow_horizontal = 0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="details" type="Control" parent="CanvasLayer" unique_id=2092319144]
+layout_mode = 3
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="area" type="Control" parent="CanvasLayer/details" unique_id=962479993]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -1200.0
+offset_top = -443.5
+offset_bottom = 443.5
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="img frame color" type="ColorRect" parent="CanvasLayer/details/area" unique_id=1255451942]
+self_modulate = Color(0.4, 0.078431375, 0.078431375, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -325.0
+offset_top = -325.0
+offset_right = 325.0
+offset_bottom = 325.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0, 0.5)
+
+[node name="photo" type="TextureRect" parent="CanvasLayer/details/area/img frame color" unique_id=1776062493]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.0
+offset_top = -310.0
+offset_right = 310.0
+offset_bottom = 310.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_245j4")
+
+[node name="photo2" type="TextureRect" parent="CanvasLayer/details/area/img frame color" unique_id=1366092561]
+z_index = 100
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.0
+offset_top = -310.0
+offset_right = 310.0
+offset_bottom = 310.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_245j4")
+
+[node name="scientific name" type="RichTextLabel" parent="CanvasLayer/details/area" unique_id=1002713461]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -529.5
+offset_top = -73.48999
+offset_right = 529.5
+offset_bottom = 74.01001
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(0, 35)
+theme = SubResource("Theme_tbgi4")
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.654902)
+theme_override_constants/line_separation = 7
+theme_override_constants/shadow_outline_size = 1
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/normal_font = ExtResource("5_3g8j0")
+theme_override_fonts/italics_font = ExtResource("6_oqdyo")
+theme_override_font_sizes/normal_font_size = 45
+theme_override_font_sizes/italics_font_size = 45
+bbcode_enabled = true
+text = "Platycladus [i]platycladuskii[/i] p[br]aaaaaa"
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="list" type="Control" parent="CanvasLayer" unique_id=731719640]
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 216.0
+offset_top = -299.0
+offset_right = 697.0
+offset_bottom = 301.0
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0, 0.5)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="species -2" parent="CanvasLayer/list" unique_id=699097035 instance=ExtResource("7_n5tjg")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_right = 0.0
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -300.0
+offset_right = -75.0
+offset_bottom = -300.0
+grow_horizontal = 1
+
+[node name="RichTextLabel" parent="CanvasLayer/list/species -2" index="1" unique_id=1371540708]
+theme_override_colors/default_color = Color(1, 1, 1, 0.44705883)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.19215687)
+
+[node name="species -1" parent="CanvasLayer/list" unique_id=1733652003 instance=ExtResource("7_n5tjg")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_right = 0.0
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -150.0
+offset_right = -30.0
+offset_bottom = -150.0
+grow_horizontal = 1
+
+[node name="RichTextLabel" parent="CanvasLayer/list/species -1" index="1" unique_id=1371540708]
+theme_override_colors/default_color = Color(1, 1, 1, 0.81960785)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.49019608)
+
+[node name="species 0" parent="CanvasLayer/list" unique_id=1004362714 instance=ExtResource("7_n5tjg")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_right = 0.0
+anchor_bottom = 0.5
+grow_horizontal = 1
+
+[node name="species 1" parent="CanvasLayer/list" unique_id=473829109 instance=ExtResource("7_n5tjg")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_right = 0.0
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = 150.0
+offset_right = -30.0
+offset_bottom = 150.0
+grow_horizontal = 1
+
+[node name="RichTextLabel" parent="CanvasLayer/list/species 1" index="1" unique_id=1371540708]
+theme_override_colors/default_color = Color(1, 1, 1, 0.81960785)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.49019608)
+
+[node name="species 2" parent="CanvasLayer/list" unique_id=1705575866 instance=ExtResource("7_n5tjg")]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_right = 0.0
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = 300.0
+offset_right = -75.0
+offset_bottom = 300.0
+grow_horizontal = 1
+
+[node name="RichTextLabel" parent="CanvasLayer/list/species 2" index="1" unique_id=1371540708]
+theme_override_colors/default_color = Color(1, 1, 1, 0.44705883)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.19215687)
+
+[node name="animation" type="ColorRect" parent="CanvasLayer" unique_id=406108079]
+material = SubResource("ShaderMaterial_xt7np")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="left frame" type="ColorRect" parent="CanvasLayer" unique_id=242154145]
+custom_minimum_size = Vector2(50, 1080)
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 50.0
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="transition origin" type="Control" parent="CanvasLayer" unique_id=1141218805]
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+grow_vertical = 2
+
+[editable path="CanvasLayer/list/species -2"]
+[editable path="CanvasLayer/list/species -1"]
+[editable path="CanvasLayer/list/species 1"]
+[editable path="CanvasLayer/list/species 2"]
