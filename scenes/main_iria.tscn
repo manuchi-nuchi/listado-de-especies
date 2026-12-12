@@ -8,6 +8,8 @@
 [ext_resource type="FontFile" uid="uid://l30lbkpk6mio" path="res://res/fonts/EBGaramond-Italic-VariableFont_wght.ttf" id="6_oqdyo"]
 [ext_resource type="PackedScene" uid="uid://qebudc088aj6" path="res://scenes/plant label.tscn" id="7_n5tjg"]
 [ext_resource type="Shader" uid="uid://bxghehd4nxg2s" path="res://shaders/bg_animation.gdshader" id="8_qn4er"]
+[ext_resource type="PackedScene" uid="uid://c7y7rtx42x13j" path="res://scenes/tooltip icon.tscn" id="9_ps5s7"]
+[ext_resource type="Texture2D" uid="uid://ccidiijupew4u" path="res://res/sprites/wikipedia icon.png" id="10_7sy1s"]
 
 [sub_resource type="Curve" id="Curve_ig1ou"]
 _data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
@@ -99,9 +101,10 @@ anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -10.0
+offset_left = -65.0
 grow_horizontal = 0
 grow_vertical = 2
+size_flags_horizontal = 8
 color = Color(0, 0, 0, 1)
 
 [node name="details" type="Control" parent="CanvasLayer" unique_id=2092319144]
@@ -303,7 +306,7 @@ grow_vertical = 2
 custom_minimum_size = Vector2(50, 1080)
 anchors_preset = 9
 anchor_bottom = 1.0
-offset_right = 50.0
+offset_right = 65.0
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
@@ -314,7 +317,39 @@ anchor_top = 0.5
 anchor_bottom = 0.5
 grow_vertical = 2
 
+[node name="icons" type="Control" parent="CanvasLayer" unique_id=65241255]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = -257.0
+offset_right = 860.0
+grow_vertical = 0
+
+[node name="plantnet" parent="CanvasLayer/icons" unique_id=1641022374 instance=ExtResource("9_ps5s7")]
+layout_mode = 1
+
+[node name="wikipedia" parent="CanvasLayer/icons" unique_id=1561636403 instance=ExtResource("9_ps5s7")]
+layout_mode = 1
+offset_left = 63.575
+offset_right = 334.575
+offset_bottom = -6.1035156e-05
+
+[node name="icon" parent="CanvasLayer/icons/wikipedia" index="0" unique_id=728776860]
+offset_top = -54.36494
+offset_bottom = 245.63507
+texture = ExtResource("10_7sy1s")
+
+[node name="tooltip" parent="CanvasLayer/icons/wikipedia" index="1" unique_id=215119985]
+offset_right = 180.495
+
+[node name="RichTextLabel" parent="CanvasLayer/icons/wikipedia/tooltip" index="0" unique_id=58363631]
+text = "info tomada de Wikipedia."
+
 [editable path="CanvasLayer/list/species -2"]
 [editable path="CanvasLayer/list/species -1"]
 [editable path="CanvasLayer/list/species 1"]
 [editable path="CanvasLayer/list/species 2"]
+[editable path="CanvasLayer/icons/plantnet"]
+[editable path="CanvasLayer/icons/wikipedia"]

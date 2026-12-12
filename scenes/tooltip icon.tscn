@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://c7y7rtx42x13j"]
+
+[ext_resource type="Texture2D" uid="uid://c3m1noc4efsky" path="res://res/sprites/plantnet icon.png" id="1_jy42h"]
+[ext_resource type="Script" uid="uid://crskwc60afwbx" path="res://scripts/tooltip.gd" id="2_tmpnl"]
+[ext_resource type="FontFile" uid="uid://crntx07k5mp21" path="res://res/fonts/EBGaramond-VariableFont_wght.ttf" id="3_82tmv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7sy1s"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.42659995, 0.37800002, 0.54, 0.11764706)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.26556668, 0.24800001, 0.31, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="plantnet" type="Control" unique_id=1641022374]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -98.0
+offset_right = 271.0
+grow_vertical = 0
+
+[node name="icon" type="TextureRect" parent="." unique_id=728776860 node_paths=PackedStringArray("tooltip")]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -51.1
+offset_right = 300.0
+offset_bottom = 248.9
+grow_vertical = 0
+scale = Vector2(0.17, 0.17)
+mouse_filter = 0
+texture = ExtResource("1_jy42h")
+script = ExtResource("2_tmpnl")
+fade_duration = 0.2
+tooltip = NodePath("../tooltip")
+
+[node name="tooltip" type="PanelContainer" parent="." unique_id=215119985]
+layout_mode = 0
+offset_top = 7.0
+offset_right = 206.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_7sy1s")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="tooltip" unique_id=58363631]
+layout_mode = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("3_82tmv")
+text = "imágenes tomadas de PlantNet."
+horizontal_alignment = 1
+
+[connection signal="mouse_entered" from="icon" to="icon" method="toogle" binds= [true]]
+[connection signal="mouse_exited" from="icon" to="icon" method="toogle" binds= [false]]

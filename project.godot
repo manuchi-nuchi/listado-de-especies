@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="listado de especies"
-run/main_scene="uid://mkcp07ehedh5"
+run/main_scene="uid://dbqivrg5urp0g"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -24,8 +24,8 @@ Signals="*res://scripts/signals.gd"
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
-window/size/window_width_override=1920
-window/size/window_height_override=1080
+window/size/mode=4
+window/size/resizable=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

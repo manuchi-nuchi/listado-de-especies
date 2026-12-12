@@ -49,3 +49,4 @@ offset_right = 2000.0
 offset_bottom = 2000.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
